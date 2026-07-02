@@ -1,0 +1,56 @@
+{
+  "name": "flatwhite",
+  "version": "0.1.0",
+  "description": "Venue-wifi simulator for web apps — a reverse proxy that makes your dev/CI network behave like conference wifi, hotel captive portals, and elevators. Scenario-first chaos for HTTP and WebSockets.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "flatwhite": "bin/flatwhite.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "scenarios",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/flatwhite.js",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "network",
+    "chaos",
+    "testing",
+    "proxy",
+    "flaky-network",
+    "packet-loss",
+    "latency",
+    "throttle",
+    "captive-portal",
+    "wifi",
+    "resilience",
+    "toxiproxy",
+    "offline-first",
+    "e2e"
+  ],
+  "author": "Sam Bessey",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sambessey/flatwhite.git"
+  },
+  "homepage": "https://github.com/sambessey/flatwhite#readme",
+  "bugs": {
+    "url": "https://github.com/sambessey/flatwhite/issues"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
